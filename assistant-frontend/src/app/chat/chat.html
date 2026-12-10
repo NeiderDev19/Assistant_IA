@@ -1,0 +1,36 @@
+<div class="chat-container">
+
+  <header class="chat-header">
+    <div class="bot-icon">🤖</div>
+    <div>
+      <h2>Assistant IA</h2>
+      <span>En línea</span>
+    </div>
+  </header>
+
+  <main class="chat-messages">
+    <div *ngFor="let message of messages" class="message" [class.bot-message]="message.sender === 'assistant'"
+      [class.user-message]="message.sender === 'user'">
+
+      <div *ngIf="message.sender === 'assistant'" class="message-avatar">
+        🤖
+      </div>
+
+      <div class="message-content">
+        {{ message.text }}
+      </div>
+
+    </div>
+
+
+  </main>
+
+  <footer class="chat-input">
+    <input #messageInput type="text" placeholder="Escribe un mensaje..." />
+
+    <button (click)="sendMessage(messageInput.value);messageInput.value='';">
+      ➤
+    </button>
+  </footer>
+
+</div>

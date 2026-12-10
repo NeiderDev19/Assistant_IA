@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-AssistantIaApplication<assistantIA>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.bussiness.assistantIA.AssistantIaApplication",
+            "projectName": "assistantIA",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
